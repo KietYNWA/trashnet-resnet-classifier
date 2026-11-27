@@ -1,0 +1,11 @@
+# Tested with: Python 3.12.3, PyTorch 2.6.0 (CPU), NumPy 1.26.4, OpenCV 4.11, Streamlit 1.67, Matplotlib 3.11.
+# Install CPU-only PyTorch separately: python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
+numpy>=1.26.4,<2
+opencv-python-headless>=4.6,<5
+matplotlib>=3.6.3,<4
+pandas>=2
+streamlit>=1.50
+pyarrow>=15,<22   # version 22 and later requires NumPy 2
+pytest>=8
+# Only needed to retrain the ResNet (train.py --archs resnet, tune_pretrained.py): torchvision matching your PyTorch (0.21.0 for torch 2.6.0), to download the ImageNet weights
+# Only needed for demo.py (screenshots, video recording): playwright

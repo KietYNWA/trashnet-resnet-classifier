@@ -1,0 +1,21 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# data and generated media (see src/data/README.txt to get TrashNet)
+src/data/dataset-resized/
+src/demo/
+*.mp4
+*.webm
+
+# checkpoints: only the two models the app needs are tracked (retraining writes the others here)
+src/results/models/*
+!src/results/models/resnet_s24127432.pt
+!src/results/models/resnet_s24127432.ood.npz
+!src/results/models/cnn_s24127432.pt
+!src/results/models/cnn_s24127432.ood.npz
+
+.DS_Store
