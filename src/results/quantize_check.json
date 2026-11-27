@@ -1,0 +1,28 @@
+{
+ "checkpoint": "resnet_s24127432",
+ "mahalanobis_threshold_q5": -1343.4730224609375,
+ "size_bytes": {
+  "fp16": 22497305,
+  "int8": 11371640
+ },
+ "fp16": {
+  "validation": {
+   "accuracy": 0.8970976253298153,
+   "rejected_q5": 0.05013192612137203
+  },
+  "test": {
+   "accuracy": 0.8726790450928382,
+   "rejected_q5": 0.03978779840848806
+  }
+ },
+ "int8": {
+  "validation": {
+   "accuracy": 0.8944591029023746,
+   "rejected_q5": 0.047493403693931395
+  },
+  "test": {
+   "accuracy": 0.8726790450928382,
+   "rejected_q5": 0.03713527851458886
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "images_total": 2527,
+ "dropped": 6,
+ "sha256_duplicate_groups": 3,
+ "sha256_duplicate_groups_with_conflicting_labels": 3,
+ "split_counts": {
+  "train": 1765,
+  "validation": 379,
+  "test": 377
+ },
+ "groups": {
+  "total": 2207,
+  "multi_image": 70,
+  "images_in_multi_image_groups": 384,
+  "largest": 61,
+  "group_distance_threshold": 12.0
+ },
+ "test_to_train_val_same_class_nearest": {
+  "min": 12.06944465637207,
+  "median": 23.633487701416016,
+  "n_below_12": 0,
+  "n_below_16": 68,
+  "n_below_20": 144
+ },
+ "images_with_other_class_nearest_below_threshold": 33
+}

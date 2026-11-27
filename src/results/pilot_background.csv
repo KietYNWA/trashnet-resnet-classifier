@@ -1,0 +1,4 @@
+config,best_epoch,clean_ce,clean_acc,trainfam_ce,trainfam_acc,heldout_ce,heldout_acc
+no_bg,12,0.3189,0.9129,1.3184,0.657,2.6113,0.4776
+bg0.5,12,0.3929,0.876,0.4707,0.8522,1.5182,0.686
+bg0.8,11,0.4008,0.8707,0.451,0.8707,1.2861,0.715

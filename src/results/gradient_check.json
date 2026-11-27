@@ -1,0 +1,5 @@
+{
+ "bce_grad_max_abs_error": 0.0,
+ "softmax_ce_grad_max_abs_error": 1.1102230246251565e-16,
+ "sigmoid_vs_2class_softmax_max_abs_error": 1.6653345369377348e-16
+}

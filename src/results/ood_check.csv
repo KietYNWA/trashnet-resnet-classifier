@@ -1,0 +1,337 @@
+model,score,ood_set,split,auroc
+cnn_s24127432,msp,edge sobel,validation,0.28260037176015207
+cnn_s24127432,msp,edge laplacian,validation,0.7518605412103787
+cnn_s24127432,msp,contrast x0.4,validation,0.4519044005541593
+cnn_s24127432,msp,brightness -90,validation,0.6309967209919174
+cnn_s24127432,msp,noise σ=50,validation,0.3841451953133158
+cnn_s24127432,msp,mean blur k=31,validation,0.6749187209779938
+cnn_s24127432,msp,faces LFW,validation,0.6263324538258576
+cnn_s24127432,msp,edge sobel,test,0.2806323832574633
+cnn_s24127432,msp,edge laplacian,test,0.7317014824560786
+cnn_s24127432,msp,contrast x0.4,test,0.43407045711994036
+cnn_s24127432,msp,brightness -90,test,0.5866079406736134
+cnn_s24127432,msp,noise σ=50,test,0.3682288625122248
+cnn_s24127432,msp,mean blur k=31,test,0.6766388281068607
+cnn_s24127432,msp,faces LFW,test,0.5720159151193634
+cnn_s24127432,maxlogit,edge sobel,validation,0.3214124101057497
+cnn_s24127432,maxlogit,edge laplacian,validation,0.6973566043121393
+cnn_s24127432,maxlogit,contrast x0.4,validation,0.3351898134933619
+cnn_s24127432,maxlogit,brightness -90,validation,0.6462152171037517
+cnn_s24127432,maxlogit,noise σ=50,validation,0.33872640819821637
+cnn_s24127432,maxlogit,mean blur k=31,validation,0.6084613724493703
+cnn_s24127432,maxlogit,faces LFW,validation,0.6662269129287599
+cnn_s24127432,maxlogit,edge sobel,test,0.3099367476025301
+cnn_s24127432,maxlogit,edge laplacian,test,0.6886349724546011
+cnn_s24127432,maxlogit,contrast x0.4,test,0.32637955659999013
+cnn_s24127432,maxlogit,brightness -90,test,0.6080954625727332
+cnn_s24127432,maxlogit,noise σ=50,test,0.3210534092268291
+cnn_s24127432,maxlogit,mean blur k=31,test,0.6207107627577764
+cnn_s24127432,maxlogit,faces LFW,test,0.6128116710875332
+cnn_s24127432,energy,edge sobel,validation,0.32711412479723756
+cnn_s24127432,energy,edge laplacian,validation,0.6740624195041806
+cnn_s24127432,energy,contrast x0.4,validation,0.31959538014912175
+cnn_s24127432,energy,brightness -90,validation,0.653831426960269
+cnn_s24127432,energy,noise σ=50,validation,0.33832958556401027
+cnn_s24127432,energy,mean blur k=31,validation,0.5876316650538496
+cnn_s24127432,energy,faces LFW,validation,0.6833905013192613
+cnn_s24127432,energy,edge sobel,test,0.31645195561778383
+cnn_s24127432,energy,edge laplacian,test,0.6725720999936677
+cnn_s24127432,energy,contrast x0.4,test,0.3138346150328223
+cnn_s24127432,energy,brightness -90,test,0.6207318703431389
+cnn_s24127432,energy,noise σ=50,test,0.3237622160150286
+cnn_s24127432,energy,mean blur k=31,test,0.601362142842066
+cnn_s24127432,energy,faces LFW,test,0.6316180371352785
+cnn_s24127432,mahalanobis,edge sobel,validation,1.0
+cnn_s24127432,mahalanobis,edge laplacian,validation,1.0
+cnn_s24127432,mahalanobis,contrast x0.4,validation,0.9960874680627397
+cnn_s24127432,mahalanobis,brightness -90,validation,0.9491161994138164
+cnn_s24127432,mahalanobis,noise σ=50,validation,0.8795608496181453
+cnn_s24127432,mahalanobis,mean blur k=31,validation,0.4311303875634394
+cnn_s24127432,mahalanobis,faces LFW,validation,0.9852374670184697
+cnn_s24127432,mahalanobis,edge sobel,test,0.9997396731138614
+cnn_s24127432,mahalanobis,edge laplacian,test,1.0
+cnn_s24127432,mahalanobis,contrast x0.4,test,0.9883556487416362
+cnn_s24127432,mahalanobis,brightness -90,test,0.9254691160846836
+cnn_s24127432,mahalanobis,noise σ=50,test,0.8599019200866819
+cnn_s24127432,mahalanobis,mean blur k=31,test,0.44548966080110325
+cnn_s24127432,mahalanobis,faces LFW,test,0.9722413793103448
+cnn_s24127433,msp,edge sobel,validation,0.27228994507139326
+cnn_s24127433,msp,edge laplacian,validation,0.6155554472608795
+cnn_s24127433,msp,contrast x0.4,validation,0.38097757604026705
+cnn_s24127433,msp,brightness -90,validation,0.6115663355170181
+cnn_s24127433,msp,noise σ=50,validation,0.5048280087161744
+cnn_s24127433,msp,mean blur k=31,validation,0.6518473137892384
+cnn_s24127433,msp,faces LFW,validation,0.5902770448548813
+cnn_s24127433,msp,edge sobel,test,0.2481337376608574
+cnn_s24127433,msp,edge laplacian,test,0.569496724806338
+cnn_s24127433,msp,contrast x0.4,test,0.35196898592124054
+cnn_s24127433,msp,brightness -90,test,0.5535182826868549
+cnn_s24127433,msp,noise σ=50,test,0.489632657656073
+cnn_s24127433,msp,mean blur k=31,test,0.637716440698239
+cnn_s24127433,msp,faces LFW,test,0.553448275862069
+cnn_s24127433,maxlogit,edge sobel,validation,0.34539581317311907
+cnn_s24127433,maxlogit,edge laplacian,validation,0.5505113442540779
+cnn_s24127433,maxlogit,contrast x0.4,validation,0.18326940079782233
+cnn_s24127433,maxlogit,brightness -90,validation,0.5982901817726136
+cnn_s24127433,maxlogit,noise σ=50,validation,0.4819515319442221
+cnn_s24127433,maxlogit,mean blur k=31,validation,0.5686746820197576
+cnn_s24127433,maxlogit,faces LFW,validation,0.6480606860158311
+cnn_s24127433,maxlogit,edge sobel,test,0.30347079061978904
+cnn_s24127433,maxlogit,edge laplacian,test,0.5235666190573353
+cnn_s24127433,maxlogit,contrast x0.4,test,0.17166799175397
+cnn_s24127433,maxlogit,brightness -90,test,0.5586474259299651
+cnn_s24127433,maxlogit,noise σ=50,test,0.4676596612936135
+cnn_s24127433,maxlogit,mean blur k=31,test,0.5778834720570749
+cnn_s24127433,maxlogit,faces LFW,test,0.6063262599469496
+cnn_s24127433,energy,edge sobel,validation,0.35365250868484627
+cnn_s24127433,energy,edge laplacian,validation,0.5342833870552279
+cnn_s24127433,energy,contrast x0.4,validation,0.16402698393912601
+cnn_s24127433,energy,brightness -90,validation,0.5953453401187683
+cnn_s24127433,energy,noise σ=50,validation,0.47596438342812986
+cnn_s24127433,energy,mean blur k=31,validation,0.5479354780320382
+cnn_s24127433,energy,faces LFW,validation,0.6587994722955145
+cnn_s24127433,energy,edge sobel,test,0.31439044811403727
+cnn_s24127433,energy,edge laplacian,test,0.5142159587417064
+cnn_s24127433,energy,contrast x0.4,test,0.15576694411414982
+cnn_s24127433,energy,brightness -90,test,0.560807435498737
+cnn_s24127433,energy,noise σ=50,test,0.46731490406602455
+cnn_s24127433,energy,mean blur k=31,test,0.559548016238769
+cnn_s24127433,energy,faces LFW,test,0.6203846153846154
+cnn_s24127433,mahalanobis,edge sobel,validation,1.0
+cnn_s24127433,mahalanobis,edge laplacian,validation,1.0
+cnn_s24127433,mahalanobis,contrast x0.4,validation,0.9989278827075835
+cnn_s24127433,mahalanobis,brightness -90,validation,0.9567463328715339
+cnn_s24127433,mahalanobis,noise σ=50,validation,0.9094757067968059
+cnn_s24127433,mahalanobis,mean blur k=31,validation,0.49212272262097867
+cnn_s24127433,mahalanobis,faces LFW,validation,0.9712401055408971
+cnn_s24127433,mahalanobis,edge sobel,test,0.999880390349612
+cnn_s24127433,mahalanobis,edge laplacian,test,1.0
+cnn_s24127433,mahalanobis,contrast x0.4,test,0.9950115739926405
+cnn_s24127433,mahalanobis,brightness -90,test,0.9388935403752928
+cnn_s24127433,mahalanobis,noise σ=50,test,0.8866311590175122
+cnn_s24127433,mahalanobis,mean blur k=31,test,0.4775731905522448
+cnn_s24127433,mahalanobis,faces LFW,test,0.9537002652519894
+cnn_s24127434,msp,edge sobel,validation,0.642017251341887
+cnn_s24127434,msp,edge laplacian,validation,0.5021616390863333
+cnn_s24127434,msp,contrast x0.4,validation,0.38079656922466426
+cnn_s24127434,msp,brightness -90,validation,0.6182357404919209
+cnn_s24127434,msp,noise σ=50,validation,0.4743701310907053
+cnn_s24127434,msp,mean blur k=31,validation,0.6774528163964327
+cnn_s24127434,msp,faces LFW,validation,0.627664907651715
+cnn_s24127434,msp,edge sobel,test,0.5852570552104075
+cnn_s24127434,msp,edge laplacian,test,0.4620309718635887
+cnn_s24127434,msp,contrast x0.4,test,0.3661884625938408
+cnn_s24127434,msp,brightness -90,test,0.5776512886180863
+cnn_s24127434,msp,noise σ=50,test,0.46090523397758376
+cnn_s24127434,msp,mean blur k=31,test,0.6578390054105777
+cnn_s24127434,msp,faces LFW,test,0.6053183023872679
+cnn_s24127434,maxlogit,edge sobel,validation,0.632528317123941
+cnn_s24127434,maxlogit,edge laplacian,validation,0.6273974700816619
+cnn_s24127434,maxlogit,contrast x0.4,validation,0.2337981495534005
+cnn_s24127434,maxlogit,brightness -90,validation,0.608893004086577
+cnn_s24127434,maxlogit,noise σ=50,validation,0.5027742775391427
+cnn_s24127434,maxlogit,mean blur k=31,validation,0.6182635876943212
+cnn_s24127434,maxlogit,faces LFW,validation,0.6502902374670184
+cnn_s24127434,maxlogit,edge sobel,test,0.5829844718530349
+cnn_s24127434,maxlogit,edge laplacian,test,0.5990684518993309
+cnn_s24127434,maxlogit,contrast x0.4,test,0.22532347374568173
+cnn_s24127434,maxlogit,brightness -90,test,0.5661969056279859
+cnn_s24127434,maxlogit,noise σ=50,test,0.48035235595831954
+cnn_s24127434,maxlogit,mean blur k=31,test,0.6188392235222931
+cnn_s24127434,maxlogit,faces LFW,test,0.6109151193633953
+cnn_s24127434,energy,edge sobel,validation,0.6330922229725496
+cnn_s24127434,energy,edge laplacian,validation,0.651749848580837
+cnn_s24127434,energy,contrast x0.4,validation,0.22266623039382907
+cnn_s24127434,energy,brightness -90,validation,0.6048830069409152
+cnn_s24127434,energy,noise σ=50,validation,0.5118733509234829
+cnn_s24127434,energy,mean blur k=31,validation,0.60065023217605
+cnn_s24127434,energy,faces LFW,validation,0.6589182058047494
+cnn_s24127434,energy,edge sobel,test,0.5882824757790458
+cnn_s24127434,energy,edge laplacian,test,0.629913669975867
+cnn_s24127434,energy,contrast x0.4,test,0.21247599012165005
+cnn_s24127434,energy,brightness -90,test,0.5648530560265674
+cnn_s24127434,energy,noise σ=50,test,0.4885420990790057
+cnn_s24127434,energy,mean blur k=31,test,0.605998775760049
+cnn_s24127434,energy,faces LFW,test,0.618129973474801
+cnn_s24127434,mahalanobis,edge sobel,validation,1.0
+cnn_s24127434,mahalanobis,edge laplacian,validation,1.0
+cnn_s24127434,mahalanobis,contrast x0.4,validation,0.9940337368857082
+cnn_s24127434,mahalanobis,brightness -90,validation,0.9512047395938485
+cnn_s24127434,mahalanobis,noise σ=50,validation,0.9276738535654862
+cnn_s24127434,mahalanobis,mean blur k=31,validation,0.4793895893233826
+cnn_s24127434,mahalanobis,faces LFW,validation,0.978377308707124
+cnn_s24127434,mahalanobis,edge sobel,test,0.9978610980165905
+cnn_s24127434,mahalanobis,edge laplacian,test,0.9996341351870484
+cnn_s24127434,mahalanobis,contrast x0.4,test,0.9879686763433219
+cnn_s24127434,mahalanobis,brightness -90,test,0.927727627718481
+cnn_s24127434,mahalanobis,noise σ=50,test,0.9046288934700166
+cnn_s24127434,mahalanobis,mean blur k=31,test,0.48379289237242223
+cnn_s24127434,mahalanobis,faces LFW,test,0.9626923076923077
+resnet_s24127432,msp,edge sobel,validation,0.728830904825224
+resnet_s24127432,msp,edge laplacian,validation,0.6427134314018977
+resnet_s24127432,msp,contrast x0.4,validation,0.7206368655188978
+resnet_s24127432,msp,brightness -90,validation,0.6735472462597726
+resnet_s24127432,msp,noise σ=50,validation,0.7148168002172082
+resnet_s24127432,msp,mean blur k=31,validation,0.8057588014564087
+resnet_s24127432,msp,faces LFW,validation,0.8857651715039578
+resnet_s24127432,msp,edge sobel,test,0.6778067811635908
+resnet_s24127432,msp,edge laplacian,test,0.5927221045669779
+resnet_s24127432,msp,contrast x0.4,test,0.7114452363697767
+resnet_s24127432,msp,brightness -90,test,0.6550950193134406
+resnet_s24127432,msp,noise σ=50,test,0.6885997931456634
+resnet_s24127432,msp,mean blur k=31,test,0.7904509283819628
+resnet_s24127432,msp,faces LFW,test,0.8723740053050398
+resnet_s24127432,maxlogit,edge sobel,validation,0.7562812845914467
+resnet_s24127432,maxlogit,edge laplacian,validation,0.7200799214708893
+resnet_s24127432,maxlogit,contrast x0.4,validation,0.7368369755153473
+resnet_s24127432,maxlogit,brightness -90,validation,0.6719181849193475
+resnet_s24127432,maxlogit,noise σ=50,validation,0.7334605022242953
+resnet_s24127432,maxlogit,mean blur k=31,validation,0.7975160295458817
+resnet_s24127432,maxlogit,faces LFW,validation,0.9232321899736148
+resnet_s24127432,maxlogit,edge sobel,test,0.7244545448149217
+resnet_s24127432,maxlogit,edge laplacian,test,0.6882902152270121
+resnet_s24127432,maxlogit,contrast x0.4,test,0.7365280836423249
+resnet_s24127432,maxlogit,brightness -90,test,0.6611951114832301
+resnet_s24127432,maxlogit,noise σ=50,test,0.7186781022873586
+resnet_s24127432,maxlogit,mean blur k=31,test,0.7899021311625355
+resnet_s24127432,maxlogit,faces LFW,test,0.9238594164456233
+resnet_s24127432,energy,edge sobel,validation,0.757464790693465
+resnet_s24127432,energy,edge laplacian,validation,0.7232336171427378
+resnet_s24127432,energy,contrast x0.4,validation,0.7388419740881782
+resnet_s24127432,energy,brightness -90,validation,0.6709296092341324
+resnet_s24127432,energy,noise σ=50,validation,0.7362034516607375
+resnet_s24127432,energy,mean blur k=31,validation,0.7959496244108576
+resnet_s24127432,energy,faces LFW,validation,0.9288786279683378
+resnet_s24127432,energy,edge sobel,test,0.7280569060501375
+resnet_s24127432,energy,edge laplacian,test,0.691787038535415
+resnet_s24127432,energy,contrast x0.4,test,0.7367461953577384
+resnet_s24127432,energy,brightness -90,test,0.6614272949222185
+resnet_s24127432,energy,noise σ=50,test,0.72123915597802
+resnet_s24127432,energy,mean blur k=31,test,0.7885723532846921
+resnet_s24127432,energy,faces LFW,test,0.9264456233421751
+resnet_s24127432,mahalanobis,edge sobel,validation,0.8356806204356695
+resnet_s24127432,mahalanobis,edge laplacian,validation,0.912211694432648
+resnet_s24127432,mahalanobis,contrast x0.4,validation,0.8391336735333227
+resnet_s24127432,mahalanobis,brightness -90,validation,0.7602355873323077
+resnet_s24127432,mahalanobis,noise σ=50,validation,0.7952673679520471
+resnet_s24127432,mahalanobis,mean blur k=31,validation,0.8004887184021275
+resnet_s24127432,mahalanobis,faces LFW,validation,0.9131002638522427
+resnet_s24127432,mahalanobis,edge sobel,test,0.8293733157905846
+resnet_s24127432,mahalanobis,edge laplacian,test,0.9024759197630322
+resnet_s24127432,mahalanobis,contrast x0.4,test,0.8363810341309655
+resnet_s24127432,mahalanobis,brightness -90,test,0.7462164653237552
+resnet_s24127432,mahalanobis,noise σ=50,test,0.7847307727487002
+resnet_s24127432,mahalanobis,mean blur k=31,test,0.7809314073834334
+resnet_s24127432,mahalanobis,faces LFW,test,0.9178381962864721
+resnet_s24127433,msp,edge sobel,validation,0.6641279300478276
+resnet_s24127433,msp,edge laplacian,validation,0.8525142542867287
+resnet_s24127433,msp,contrast x0.4,validation,0.7403317994166011
+resnet_s24127433,msp,brightness -90,validation,0.6967787748623304
+resnet_s24127433,msp,noise σ=50,validation,0.6821798790039055
+resnet_s24127433,msp,mean blur k=31,validation,0.7533851755418022
+resnet_s24127433,msp,faces LFW,validation,0.8491688654353562
+resnet_s24127433,msp,edge sobel,test,0.6162007753519689
+resnet_s24127433,msp,edge laplacian,test,0.8044734009245122
+resnet_s24127433,msp,contrast x0.4,test,0.70254487120855
+resnet_s24127433,msp,brightness -90,test,0.6474259299650318
+resnet_s24127433,msp,noise σ=50,test,0.642141997762596
+resnet_s24127433,msp,mean blur k=31,test,0.7072659344679834
+resnet_s24127433,msp,faces LFW,test,0.8026525198938992
+resnet_s24127433,maxlogit,edge sobel,validation,0.6962775252191227
+resnet_s24127433,maxlogit,edge laplacian,validation,0.907923225262982
+resnet_s24127433,maxlogit,contrast x0.4,validation,0.7656240209967906
+resnet_s24127433,maxlogit,brightness -90,validation,0.7028007323814232
+resnet_s24127433,maxlogit,noise σ=50,validation,0.6266107866138498
+resnet_s24127433,maxlogit,mean blur k=31,validation,0.7600615423173049
+resnet_s24127433,maxlogit,faces LFW,validation,0.8941292875989446
+resnet_s24127433,maxlogit,edge sobel,test,0.6522454952894905
+resnet_s24127433,maxlogit,edge laplacian,test,0.8810306130346376
+resnet_s24127433,maxlogit,contrast x0.4,test,0.7299284452856208
+resnet_s24127433,maxlogit,brightness -90,test,0.6568258413131732
+resnet_s24127433,maxlogit,noise σ=50,test,0.5827593242758339
+resnet_s24127433,maxlogit,mean blur k=31,test,0.7303224535457226
+resnet_s24127433,maxlogit,faces LFW,test,0.8584748010610079
+resnet_s24127433,energy,edge sobel,validation,0.6990970544621661
+resnet_s24127433,energy,edge laplacian,validation,0.9173077324719265
+resnet_s24127433,energy,contrast x0.4,validation,0.7682555816236312
+resnet_s24127433,energy,brightness -90,validation,0.7031627460126287
+resnet_s24127433,energy,noise σ=50,validation,0.6228444524891918
+resnet_s24127433,energy,mean blur k=31,validation,0.7602007783293071
+resnet_s24127433,energy,faces LFW,validation,0.8991292875989446
+resnet_s24127433,energy,edge sobel,test,0.655763426183256
+resnet_s24127433,energy,edge laplacian,test,0.8919995215613985
+resnet_s24127433,energy,contrast x0.4,test,0.7324332120819819
+resnet_s24127433,energy,brightness -90,test,0.6574731405976261
+resnet_s24127433,energy,noise σ=50,test,0.5798324057722211
+resnet_s24127433,energy,mean blur k=31,test,0.7330242244721344
+resnet_s24127433,energy,faces LFW,test,0.8650530503978779
+resnet_s24127433,mahalanobis,edge sobel,validation,0.9056954490709477
+resnet_s24127433,mahalanobis,edge laplacian,validation,0.9367102707444254
+resnet_s24127433,mahalanobis,contrast x0.4,validation,0.8079448068448424
+resnet_s24127433,mahalanobis,brightness -90,validation,0.760653295368314
+resnet_s24127433,mahalanobis,noise σ=50,validation,0.8914864140461289
+resnet_s24127433,mahalanobis,mean blur k=31,validation,0.8614044736530656
+resnet_s24127433,mahalanobis,faces LFW,validation,0.9798284960422163
+resnet_s24127433,mahalanobis,edge sobel,test,0.8926046056751261
+resnet_s24127433,mahalanobis,edge laplacian,test,0.9382040259201149
+resnet_s24127433,mahalanobis,contrast x0.4,test,0.8089059938506568
+resnet_s24127433,mahalanobis,brightness -90,test,0.7638412991015204
+resnet_s24127433,mahalanobis,noise σ=50,test,0.8852802735543063
+resnet_s24127433,mahalanobis,mean blur k=31,test,0.8483279274461932
+resnet_s24127433,mahalanobis,faces LFW,test,0.9759681697612732
+resnet_s24127434,msp,edge sobel,validation,0.7641968518737686
+resnet_s24127434,msp,edge laplacian,validation,0.8563780536197882
+resnet_s24127434,msp,contrast x0.4,validation,0.7570540444580587
+resnet_s24127434,msp,brightness -90,validation,0.6738883744891779
+resnet_s24127434,msp,noise σ=50,validation,0.687923364498994
+resnet_s24127434,msp,mean blur k=31,validation,0.7643708968887714
+resnet_s24127434,msp,faces LFW,validation,0.9214116094986807
+resnet_s24127434,msp,edge sobel,test,0.7441268143728584
+resnet_s24127434,msp,edge laplacian,test,0.8402366863905325
+resnet_s24127434,msp,contrast x0.4,test,0.7539207339811017
+resnet_s24127434,msp,brightness -90,test,0.6739863082129615
+resnet_s24127434,msp,noise σ=50,test,0.6682591167179112
+resnet_s24127434,msp,mean blur k=31,test,0.7536252277860254
+resnet_s24127434,msp,faces LFW,test,0.9098010610079575
+resnet_s24127434,maxlogit,edge sobel,validation,0.788765046191547
+resnet_s24127434,maxlogit,edge laplacian,validation,0.9195703176669614
+resnet_s24127434,maxlogit,contrast x0.4,validation,0.7825760054580516
+resnet_s24127434,maxlogit,brightness -90,validation,0.6912650287870454
+resnet_s24127434,maxlogit,noise σ=50,validation,0.693054211541273
+resnet_s24127434,maxlogit,mean blur k=31,validation,0.7774521202163728
+resnet_s24127434,maxlogit,faces LFW,validation,0.959287598944591
+resnet_s24127434,maxlogit,edge sobel,test,0.7724672656530335
+resnet_s24127434,maxlogit,edge laplacian,test,0.913100071062204
+resnet_s24127434,maxlogit,contrast x0.4,test,0.7763229179126006
+resnet_s24127434,maxlogit,brightness -90,test,0.689268200015479
+resnet_s24127434,maxlogit,noise σ=50,test,0.6710101386768358
+resnet_s24127434,maxlogit,mean blur k=31,test,0.7696740285233837
+resnet_s24127434,maxlogit,faces LFW,test,0.953395225464191
+resnet_s24127434,energy,edge sobel,validation,0.7910694021901825
+resnet_s24127434,energy,edge laplacian,validation,0.9253346885638501
+resnet_s24127434,energy,contrast x0.4,validation,0.7847550490458852
+resnet_s24127434,energy,brightness -90,validation,0.6922675280734609
+resnet_s24127434,energy,noise σ=50,validation,0.6931238295472741
+resnet_s24127434,energy,mean blur k=31,validation,0.7781343766751833
+resnet_s24127434,energy,faces LFW,validation,0.9639445910290237
+resnet_s24127434,energy,edge sobel,test,0.7752464310591083
+resnet_s24127434,energy,edge laplacian,test,0.920797303857763
+resnet_s24127434,energy,contrast x0.4,test,0.7785321785138852
+resnet_s24127434,energy,brightness -90,test,0.6898803199909941
+resnet_s24127434,energy,noise σ=50,test,0.6705387359370713
+resnet_s24127434,energy,mean blur k=31,test,0.7719466118807562
+resnet_s24127434,energy,faces LFW,test,0.9591379310344827
+resnet_s24127434,mahalanobis,edge sobel,validation,0.9283561100242966
+resnet_s24127434,mahalanobis,edge laplacian,validation,0.9610974582466009
+resnet_s24127434,mahalanobis,contrast x0.4,validation,0.8753489602550804
+resnet_s24127434,mahalanobis,brightness -90,validation,0.7293739252720324
+resnet_s24127434,mahalanobis,noise σ=50,validation,0.8426215356339763
+resnet_s24127434,mahalanobis,mean blur k=31,validation,0.8323250325464178
+resnet_s24127434,mahalanobis,faces LFW,validation,0.9734300791556728
+resnet_s24127434,mahalanobis,edge sobel,test,0.9222396555242068
+resnet_s24127434,mahalanobis,edge laplacian,test,0.9555544610881663
+resnet_s24127434,mahalanobis,contrast x0.4,test,0.8723765030359744
+resnet_s24127434,mahalanobis,brightness -90,test,0.7271000288470333
+resnet_s24127434,mahalanobis,noise σ=50,test,0.8285360482378684
+resnet_s24127434,mahalanobis,mean blur k=31,test,0.7927868344954232
+resnet_s24127434,mahalanobis,faces LFW,test,0.9711803713527851

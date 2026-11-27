@@ -1,0 +1,30 @@
+{
+ "note": "24 hand-picked Wikimedia Commons photos (one object on a non-white background): plastic 5, glass 5, metal 5, paper 4, cardboard 5; no trash images (none showed a single object). Labels assigned by the person running the check from the search term and a visual look, so they are noisy. The photos are NOT in the package. Correct predictions out of 24; one run, +-10 points of sampling noise.",
+ "n_images": 24,
+ "correct_of_24": {
+  "resnet_s24127432_shipped_fp16": {
+   "roi_off": 11,
+   "roi_auto": 14
+  },
+  "resnet_s24127433_fp16": {
+   "roi_off": 11,
+   "roi_auto": 8
+  },
+  "cnn_s24127432_scratch": {
+   "roi_off": 10,
+   "roi_auto": 10
+  },
+  "pilot_no_bg": {
+   "roi_off": 14,
+   "roi_auto": 14
+  },
+  "pilot_bg0.5": {
+   "roi_off": 12,
+   "roi_auto": 12
+  },
+  "pilot_bg0.8": {
+   "roi_off": 11,
+   "roi_auto": 11
+  }
+ }
+}
